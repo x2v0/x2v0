@@ -1,1 +1,4 @@
 - filestash : az
+- dsh : -ya.ru
+- dsh-llm-deepsick : .ya.ru
+- mdnote : google
